@@ -198,7 +198,7 @@ This project provides hands-on experience with:
 
 ---
 
-## Team AstraSena
+## Team Gen-z Coders
 
 
 TEAM id : 07
